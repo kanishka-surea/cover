@@ -1,5 +1,5 @@
 # Ex.06 Book Front Cover Page Design
-## Date:
+## Date: 07/12/2026
 
 ## AIM:
 To design a book front cover page using HTML and CSS.
@@ -34,6 +34,7 @@ Publish the website in the LocalHost.
 
 
 ## OUTPUT:
+<img width="1920" height="1080" alt="Screenshot 2026-12-07 154301" src="https://github.com/user-attachments/assets/c3a2b181-d99a-4b5f-98ed-96523611b159" />
 
 
 ## RESULT:
